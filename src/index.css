@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-background: #F4F8FF;
+  --color-background-alt: #EEF5FF;
+  --color-navy: #102A56;
+  --color-primary: #2563EB;
+  --color-primary-dark: #1D4ED8;
+  --color-cyan: #22B8CF;
+  --color-lavender: #8B7CF6;
+  --color-warning: #F59E0B;
+  --color-danger: #EF6B73;
+  --color-glassWhite: #FFFFFF;
+  --color-glassBlue: #EAF3FF;
+  --color-border: #D6E5FA;
+  --color-text: #172B4D;
+  --color-muted: #64748B;
+  --color-glow: #AFCBFF;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-white/60 backdrop-blur-[20px] border border-white/75 shadow-[0_12px_40px_rgba(30,80,160,0.08)] rounded-[1.25rem];
+  }
+  
+  .glass-panel-blue {
+    @apply bg-glassBlue/60 backdrop-blur-[24px] border border-white/75 shadow-[0_12px_40px_rgba(30,80,160,0.12)] rounded-[1.25rem];
+  }
+  
+  .text-glow {
+    text-shadow: 0 0 12px var(--color-glow);
+  }
+}
